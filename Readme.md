@@ -46,4 +46,23 @@ python -m venv myenv
 python -m pip install -r requirements.txt
 ```
 
+## Environment variables
+
+Create a `.env` file in the repository root for hosted integrations. The scripts use `load_dotenv()`, so API keys should be added to this file rather than committed to source control.
+
+```text
+GOOGLE_API_KEY=your_gemini_api_key
+ANTHROPIC_API_KEY=your_anthropic_api_key
+HUGGINGFACEHUB_API_TOKEN=your_hugging_face_token
+```
+
+Environment variable names can vary by LangChain integration. Check the integration used by the script before running it.
+
+For Ollama examples, install Ollama and pull the model used by the example:
+
+```powershell
+ollama pull llama3.2:3b
+ollama pull nomic-embed-text
+```
+
 
