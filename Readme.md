@@ -101,3 +101,17 @@ The `ChatModels/` and `Prompts/` directories demonstrate direct model calls, reu
 
 The `Chains/` and `Runnables/` directories show how to compose model calls and parsers using operators and runnable components.
 
+### Embeddings and document search
+
+The `EmbeddingModels/` directory compares text through embeddings. The `RAG/` directory builds toward a complete retrieval workflow:
+
+```text
+Document loader -> text splitter -> embeddings -> vector store -> retriever -> LLM
+```
+
+## Notes
+
+- Keep API keys in `.env`; the repository `.gitignore` excludes `.env` files.
+- Ollama must be running for scripts that instantiate `ChatOllama` or `OllamaEmbeddings`.
+- Model names and package APIs can change across LangChain releases. If an example fails, verify the installed package version and integration API.
+- The `RAG/Books/` directory contains source PDFs used by several document-loader experiments.
