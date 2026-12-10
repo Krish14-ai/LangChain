@@ -31,3 +31,19 @@ A collection of Python and notebook experiments for learning LangChain. The exam
 | `RAG/VectorStores/` | Chroma and Ollama embedding experiments |
 | `RAG/Retrivers/` | Wikipedia, vector, multi-query, and compression retrieval notebooks |
 
+## Requirements
+
+- Python 3.10 or later recommended
+- A virtual environment
+- Provider credentials for hosted models
+- [Ollama](https://ollama.com/) for examples that use local chat or embedding models
+
+Install the Python dependencies:
+
+```powershell
+python -m venv myenv
+.\myenv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+```
+
+
