@@ -91,3 +91,13 @@ Jupyter notebooks can be opened directly in VS Code or with Jupyter:
 jupyter notebook
 ```
 
+## Example workflows
+
+### Chat and prompts
+
+The `ChatModels/` and `Prompts/` directories demonstrate direct model calls, reusable prompt templates, role-based messages, and conversation state.
+
+### Chains and runnables
+
+The `Chains/` and `Runnables/` directories show how to compose model calls and parsers using operators and runnable components.
+
