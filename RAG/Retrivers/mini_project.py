@@ -7,7 +7,7 @@ import streamlit as st
 
 
 ## Retriver 
-retriever = WikipediaRetriever(top_k_results= 2, lang = 'en', doc_content_chars_max=1000)
+retriever = WikipediaRetriever(top_k_results= 2, lang = 'en', doc_content_chars_max=1000,wiki_client=None)
 
 
 st.title("Wikipedia Explorer")
