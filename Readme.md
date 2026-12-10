@@ -66,3 +66,28 @@ ollama pull nomic-embed-text
 ```
 
 
+## Running examples
+
+Run Python scripts from the repository root so relative paths resolve correctly:
+
+```powershell
+python ChatModels\chatmodel_gemini.py
+python Chains\simple_chains.py
+python EmbeddingModels\embeddings_huggingface.py
+python RAG\DocLoaders\text_loader.py
+```
+
+Launch Streamlit applications with:
+
+```powershell
+streamlit run Prompts\chatbot.py
+streamlit run Prompts\Prompts_ui.py
+streamlit run RAG\Retrivers\mini_project.py
+```
+
+Jupyter notebooks can be opened directly in VS Code or with Jupyter:
+
+```powershell
+jupyter notebook
+```
+
