@@ -15,3 +15,18 @@ st.title("Wikipedia Explorer")
 st.header("Search and Summarize wikipedia docs")
 
 topic = st.text_input("Enter the topic")
+if st.button("submit") : 
+
+    text = retriever.invoke(topic)
+
+    model = ChatOllama(model = 'llama3.2:3b')
+    parser = StrOutputParser()
+    prompt = PromptTemplate(
+        template= "explain this text in short : \n {text}",
+        input_variables= ['text']
+) 
+    
+    chain = prompt | model | parser 
+    result = chain.invoke({'text' : text})
+    
+    st.text(result)
